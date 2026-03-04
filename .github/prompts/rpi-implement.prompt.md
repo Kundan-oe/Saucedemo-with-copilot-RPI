@@ -18,6 +18,7 @@ Required output:
 - summary of created/updated files
 - validation steps
 - residual risks
+- Should be simple and concise, 30-40 lines
 
 Save the output to:
 `docs/rpi/implementation/copilot-governance.md`

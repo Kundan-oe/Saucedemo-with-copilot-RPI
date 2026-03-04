@@ -3,13 +3,12 @@ import { createSauceDemoHelper } from './fixtures/saucedemo.fixture';
 import { TEST_CREDENTIALS, TEST_DATA } from './data/testdata';
 
 /**
- * Sauce Demo Test Suite
+ * Sauce Demo - Positive Test Suite
  * 
- * Test cases for e-commerce functionality.
- * Each test follows RPI discipline:
- * - Research: Verified locator strategies work
- * - Plan: Approved scope and acceptance criteria
- * - Implement: Executed per approved plan with evidence capture
+ * Happy path test cases for e-commerce functionality.
+ * Following RPI Governance:
+ * - Rule 1: Test names follow "Feature: Should..." format
+ * - Rule 2: Only positive/success scenarios in this file
  */
 
 test.use({
@@ -17,23 +16,21 @@ test.use({
   video: 'retain-on-failure',
 });
 
-test.describe('Sauce Demo - E-Commerce Shopping', () => {
+test.describe('Sauce Demo - Positive Tests', () => {
 
   /**
-   * Test Case 1: Login
+   * Test Case 1: Login Success
    * 
    * User Story: As a shopper, I want to log in to the store
    * so that I can access my account.
    * 
    * Acceptance Criteria:
    * - Login page displays username and password fields
-   * - User can enter credentials
+   * - User can enter valid credentials
    * - Login button is clickable
    * - Successful login redirects to inventory page
-   * 
-   * Locator Strategy: data-test attributes (primary), role-based fallback
    */
-  test('Login: User logs in with valid credentials', async ({ page }) => {
+  test('Login: Should succeed with valid credentials', async ({ page }) => {
     const helper = createSauceDemoHelper(page);
 
     // Navigate to homepage
@@ -62,7 +59,7 @@ test.describe('Sauce Demo - E-Commerce Shopping', () => {
    * - Product list is not empty
    * - Multiple products are visible
    */
-  test('Browse Products: User can view product inventory', async ({ page }) => {
+  test('Browse: Should display product inventory', async ({ page }) => {
     const helper = createSauceDemoHelper(page);
 
     // Navigate and login
@@ -92,7 +89,7 @@ test.describe('Sauce Demo - E-Commerce Shopping', () => {
    * - Cart count increases
    * - Cart is accessible
    */
-  test('Add to Cart: User adds product and verifies cart', async ({ page }) => {
+  test('Cart: Should add item and verify count', async ({ page }) => {
     const helper = createSauceDemoHelper(page);
 
     // Navigate and login

@@ -11,6 +11,7 @@ Create a plan including:
 Constraints:
 - Plan only
 - Do not generate final file contents
+- Should be simple and concise, 30-40 lines
 
 Save the output to:
 `docs/rpi/plan/copilot-governance.md`

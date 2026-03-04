@@ -12,7 +12,8 @@ Constraints:
 - Do not create or modify files
 
 Output format:
-facts | assumptions | unknowns | risks | evidence gaps | proposed governance files
+- Should be simple and concise, 30-40 lines
+- facts | assumptions | unknowns | risks | proposed governance files
 
 Save the output to:
 `docs/rpi/research/copilot-governance.md`
